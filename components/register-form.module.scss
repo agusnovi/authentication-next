@@ -1,0 +1,40 @@
+
+.form {
+    background: #f6f0f0;
+    border-radius: 4px;
+    width: 600px;
+    height: auto;
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form input {
+    padding: 10px;
+}
+
+.form button {
+    border: none;
+    padding: 10px;
+    background: #4f44a1;
+    color: white;
+    border-radius: 5px;
+}
+
+.form p {
+    margin: 0;
+    text-align: center;
+}
+
+.image {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.image img {
+    border-radius: 50%;
+    object-fit: cover;
+}

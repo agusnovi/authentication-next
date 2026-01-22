@@ -1,0 +1,16 @@
+.main, .header {
+    width: min(90%, 1300px);
+    margin: 32px auto;
+    color: white;
+}
+
+.header {
+    text-align: center;
+}
+
+.main {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-auto-rows: auto;
+}
