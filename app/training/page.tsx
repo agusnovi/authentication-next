@@ -1,8 +1,16 @@
 import ActivityItem from "@/components/training-item"
 import { getTrainings } from "@/lib/training"
 import styles from './page.module.scss'
+import { verifyAuth } from "@/lib/auth"
+import { redirect } from "next/navigation"
 
-export default function TrainingPage() {
+export default async function TrainingPage() {
+  const res = await verifyAuth()
+  
+  if (!res.user) {
+    return redirect('/')
+  } 
+  
     const trainings = getTrainings()
 
     return (

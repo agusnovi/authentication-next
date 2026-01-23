@@ -44,3 +44,5 @@ next-env.d.ts
 db.js
 training.db
 /lib
+pnpm-lock.yaml
+pnpm-workspace.yaml

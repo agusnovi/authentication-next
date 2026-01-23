@@ -20,11 +20,17 @@
     background: #4f44a1;
     color: white;
     border-radius: 5px;
+    font-family: 'Courier New', Courier, monospace;
 }
 
 .form p {
     margin: 0;
     text-align: center;
+}
+
+.form p a {
+    text-decoration: none;
+    color: black;
 }
 
 .image {
